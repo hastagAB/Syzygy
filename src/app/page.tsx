@@ -3,6 +3,7 @@
 import TransitMap from "@/components/map";
 import SearchPanel from "@/components/search/SearchPanel";
 import ResultsList from "@/components/results/ResultsList";
+import DonationPopup from "@/components/DonationPopup";
 import { useSearchStore } from "@/lib/store/search-store";
 
 export default function Home() {
@@ -60,6 +61,7 @@ export default function Home() {
           </div>
         )}
       </main>
+      <DonationPopup />
     </div>
   );
 }
